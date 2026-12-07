@@ -1,0 +1,280 @@
+
+/* Dashboard */
+.app {
+  min-height: 100vh;
+  padding: 1px 0;
+  transition: 0.3s;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+  text-align: left;
+  font-size: 27px;
+}
+
+.dashboard-header p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.theme-btn {
+  background: #e0e7ff;
+  color: #4338ca;
+  white-space: nowrap;
+}
+
+/* Statistics */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: #f1f5ff;
+  padding: 18px 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  color: #4f46e5;
+  font-size: 25px;
+}
+
+.stat-card p {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Updated Form */
+.todo-form {
+  flex-wrap: wrap;
+}
+
+.todo-form input,
+.todo-form select {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+}
+
+.todo-form input[type="text"] {
+  flex: 1 1 100%;
+}
+
+.todo-form input[type="date"],
+.todo-form select {
+  flex: 1;
+}
+
+.todo-form button {
+  flex: 1;
+}
+
+/* Search */
+.search-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  margin-top: 5px;
+  font-family: inherit;
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+}
+
+/* Active Filter */
+.filters button.active {
+  background: #4f46e5;
+  color: white;
+}
+
+/* Task content */
+.task-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-content > input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #c7d2fe;
+  border-radius: 6px;
+}
+
+.task-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+.priority,
+.due-date {
+  font-size: 11px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.priority.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.priority.medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.priority.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.due-date {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+/* Task Buttons */
+.todo-item .edit-btn {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.todo-item .save-btn {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.todo-item .delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.todo-item .edit-btn:hover,
+.todo-item .save-btn:hover,
+.todo-item .delete-btn:hover {
+  filter: brightness(0.95);
+}
+
+/* Dark Mode */
+.app.dark {
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.dark .container {
+  background: #1e293b;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+.dark .dashboard-header p,
+.dark .stat-card p,
+.dark .footer {
+  color: #cbd5e1;
+}
+
+.dark .stat-card {
+  background: #334155;
+}
+
+.dark .todo-item {
+  background: #334155;
+  border-color: #475569;
+}
+
+.dark .todo-item:hover {
+  background: #3f5068;
+}
+
+.dark .todo-item span {
+  color: #f1f5f9;
+}
+
+.dark .todo-item .completed {
+  color: #94a3b8;
+}
+
+.dark .search-input,
+.dark .todo-form input,
+.dark .todo-form select,
+.dark .task-content > input {
+  background: #334155;
+  color: white;
+  border-color: #475569;
+}
+
+.dark .search-input::placeholder,
+.dark .todo-form input::placeholder {
+  color: #94a3b8;
+}
+
+.dark .filters button {
+  background: #334155;
+  color: #c7d2fe;
+}
+
+.dark .filters button.active {
+  background: #6366f1;
+  color: white;
+}
+
+.dark .theme-btn {
+  background: #334155;
+  color: #facc15;
+}
+
+.dark .footer {
+  border-color: #475569;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .dashboard-header h1 {
+    font-size: 21px;
+  }
+
+  .stats {
+    gap: 7px;
+  }
+
+  .stat-card {
+    padding: 14px 5px;
+  }
+
+  .stat-card h3 {
+    font-size: 21px;
+  }
+
+  .todo-item {
+    flex-wrap: wrap;
+  }
+
+  .todo-item button {
+    padding: 8px 10px;
+  }
+}
