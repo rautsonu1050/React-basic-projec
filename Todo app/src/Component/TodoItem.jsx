@@ -1,4 +1,4 @@
-
+import "./App.css";
 import { useState } from "react";
 const TodoItem = ({ todo, deleteTodo, toggleTodo, editTodo }) => {
   const [isEditing, setIsEditing] = useState(false);
