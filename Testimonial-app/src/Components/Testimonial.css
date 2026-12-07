@@ -1,0 +1,159 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.testimonial-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff, #e0e7ff);
+  padding: 40px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.testimonial-section h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #2563eb;
+  margin-bottom: 35px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.review-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px 35px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(37, 99, 235, 0.18);
+}
+
+.review-image {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #dbeafe;
+  outline: 3px solid #2563eb;
+  margin-bottom: 22px;
+  transition: transform 0.3s ease;
+}
+
+.review-image:hover {
+  transform: scale(1.08);
+}
+
+.review-card h2 {
+  color: #0f172a;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.review-card h4 {
+  color: #2563eb;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.review-message {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.8;
+  min-height: 110px;
+  font-style: italic;
+}
+
+.slider-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.slider-buttons button {
+  padding: 12px 27px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slider-buttons button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #4338ca);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.25);
+}
+
+.slider-buttons button:active {
+  transform: scale(0.96);
+}
+
+.review-count {
+  margin-top: 25px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+  .testimonial-section h1 {
+    font-size: 28px;
+  }
+
+  .review-card {
+    padding: 30px 20px;
+  }
+
+  .review-image {
+    width: 105px;
+    height: 105px;
+  }
+
+  .review-card h2 {
+    font-size: 22px;
+  }
+
+  .review-message {
+    font-size: 15px;
+    min-height: auto;
+  }
+
+  .slider-buttons {
+    gap: 10px;
+  }
+
+  .slider-buttons button {
+    padding: 11px 20px;
+    font-size: 14px;
+  }
+}
